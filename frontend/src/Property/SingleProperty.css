@@ -1,0 +1,84 @@
+/* MAIN CONTAINER */
+.sp-container {
+  max-width: 950px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+}
+
+/* BACK BUTTON */
+.sp-back-btn {
+  padding: 8px 14px;
+  border: none;
+  background: #f2f2f2;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.sp-back-btn:hover {
+  background: #ddd;
+}
+
+/* TITLE */
+.sp-title {
+  font-size: 30px;
+  margin-bottom: 18px;
+  color: #222;
+}
+
+/* IMAGE */
+.sp-image-wrapper {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.sp-image {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+/* INFO */
+.sp-info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ROW */
+.sp-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 14px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.sp-label {
+  font-weight: bold;
+}
+
+.sp-value {
+  color: #555;
+}
+
+/* DESCRIPTION */
+.sp-description {
+  margin-top: 10px;
+  padding: 15px;
+  background: #f4f8ff;
+  border-radius: 10px;
+}
+
+/* STATES */
+.sp-loading,
+.sp-notfound {
+  text-align: center;
+  margin-top: 50px;
+}

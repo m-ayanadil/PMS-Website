@@ -1,0 +1,173 @@
+/* Properties Page */
+
+.properties-container {
+    min-height: 100vh;
+    background: #f5f7fb;
+    padding: 40px 8%;
+}
+
+/* Header */
+
+.properties-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.properties-header h1 {
+    color: #1e3a5f;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.add-btn {
+    background: #2563eb;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Grid */
+
+.properties-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+/* Card */
+
+.property-card {
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.property-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.property-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.property-content {
+    padding: 20px;
+}
+
+.property-content h2 {
+    color: #1e3a5f;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.property-content p {
+    margin: 10px 0;
+    color: #555;
+    font-size: 15px;
+}
+
+.property-content strong {
+    color: #111827;
+}
+
+/* Buttons */
+
+.property-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.details-btn,
+.edit-btn {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    padding: 11px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.details-btn {
+    background: #2563eb;
+    color: #fff;
+}
+
+.details-btn:hover {
+    background: #1d4ed8;
+}
+
+.edit-btn {
+    background: #10b981;
+    color: #fff;
+}
+
+.edit-btn:hover {
+    background: #059669;
+}
+
+/* No Properties */
+
+.no-properties {
+    text-align: center;
+    padding: 80px 20px;
+    color: #6b7280;
+}
+
+.no-properties h2 {
+    font-size: 2rem;
+}
+
+/* Loading */
+
+.loading {
+    text-align: center;
+    padding: 100px 20px;
+    font-size: 1.5rem;
+    color: #2563eb;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .properties-container {
+        padding: 25px;
+    }
+
+    .properties-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .properties-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .property-buttons {
+        flex-direction: column;
+    }
+
+    .details-btn,
+    .edit-btn {
+        width: 100%;
+    }
+
+}

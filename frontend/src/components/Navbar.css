@@ -1,0 +1,96 @@
+/* Navbar */
+
+.navbar {
+    height: 70px;
+    background-color: #111827;   /* Dark */
+    color: #ffffff;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 0 80px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    border-bottom: 1px solid #1f2937;
+}
+
+.logo a {
+    text-decoration: none;
+    color: #3B82F6;
+    font-size: 28px;
+    font-weight: bold;
+}
+ 
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #d1d5db;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #3B82F6;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.auth-buttons a {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.login-btn {
+    color: #ffffff;
+    border: 1px solid #3B82F6;
+}
+
+.login-btn:hover {
+    background-color: #3B82F6;
+}
+
+.register-btn {
+    background-color: #3B82F6;
+    color: white;
+}
+
+.register-btn:hover {
+    background-color: #2563EB;
+}
+
+.danger {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    margin-left: 10px;
+}
+
+.danger:hover {
+    background: #dc2626;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(239, 68, 68, 0.3);
+}
+
+.danger:active {
+    transform: scale(0.96);
+}
